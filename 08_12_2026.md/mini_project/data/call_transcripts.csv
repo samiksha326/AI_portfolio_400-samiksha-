@@ -1,0 +1,801 @@
+call_id,agent_id,call_date,duration_sec,transcript,resolved
+CALL001,AGENT02,2026-05-29,116,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL002,AGENT09,2026-07-21,418,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL003,AGENT09,2026-01-05,346,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL004,AGENT01,2026-05-06,536,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",Yes
+CALL005,AGENT01,2026-05-03,474,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL006,AGENT04,2026-09-17,558,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL007,AGENT05,2026-07-22,502,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL008,AGENT10,2026-03-01,202,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL009,AGENT10,2026-03-05,193,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL010,AGENT05,2026-06-24,224,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL011,AGENT03,2026-06-17,186,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL012,AGENT05,2026-08-23,195,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL013,AGENT04,2026-08-30,556,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL014,AGENT06,2026-02-22,397,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",Yes
+CALL015,AGENT06,2026-10-14,124,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL016,AGENT02,2026-01-28,458,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL017,AGENT10,2026-04-28,437,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL018,AGENT03,2026-04-15,210,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL019,AGENT03,2026-04-14,236,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL020,AGENT02,2026-01-16,70,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",No
+CALL021,AGENT06,2026-05-05,511,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL022,AGENT05,2026-08-30,408,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL023,AGENT08,2026-09-15,533,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL024,AGENT10,2026-08-22,146,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL025,AGENT06,2026-03-18,473,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL026,AGENT01,2026-01-19,318,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL027,AGENT06,2026-05-16,449,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL028,AGENT09,2026-10-28,318,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL029,AGENT07,2026-02-17,247,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL030,AGENT10,2026-10-02,256,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL031,AGENT04,2026-03-12,445,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL032,AGENT08,2026-09-20,537,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL033,AGENT01,2026-07-26,504,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",No
+CALL034,AGENT04,2026-07-05,235,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL035,AGENT05,2026-03-29,399,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL036,AGENT01,2026-07-27,306,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL037,AGENT05,2026-08-14,309,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL038,AGENT05,2026-05-21,305,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL039,AGENT03,2026-08-16,443,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL040,AGENT04,2026-03-15,518,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL041,AGENT10,2026-09-07,109,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",Yes
+CALL042,AGENT05,2026-02-20,73,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL043,AGENT03,2026-08-13,514,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL044,AGENT07,2026-05-06,583,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL045,AGENT02,2026-06-22,254,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL046,AGENT05,2026-10-21,573,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL047,AGENT08,2026-02-15,482,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL048,AGENT03,2026-08-03,220,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",Yes
+CALL049,AGENT06,2026-04-07,216,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL050,AGENT09,2026-06-29,115,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL051,AGENT02,2026-05-09,102,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL052,AGENT09,2026-03-11,443,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL053,AGENT02,2026-04-19,85,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL054,AGENT08,2026-06-12,214,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL055,AGENT02,2026-01-25,257,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",Yes
+CALL056,AGENT01,2026-02-06,395,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",No
+CALL057,AGENT05,2026-03-05,396,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL058,AGENT04,2026-06-27,61,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL059,AGENT06,2026-01-24,394,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",No
+CALL060,AGENT02,2026-02-21,290,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL061,AGENT04,2026-04-12,133,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL062,AGENT10,2026-10-22,545,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL063,AGENT01,2026-02-05,164,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL064,AGENT05,2026-03-02,229,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",No
+CALL065,AGENT03,2026-01-18,489,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL066,AGENT07,2026-03-01,557,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL067,AGENT06,2026-10-17,249,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",No
+CALL068,AGENT05,2026-07-21,310,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL069,AGENT04,2026-02-25,299,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL070,AGENT07,2026-03-16,567,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL071,AGENT02,2026-09-14,598,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL072,AGENT06,2026-10-11,365,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL073,AGENT10,2026-05-19,560,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL074,AGENT02,2026-05-02,260,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL075,AGENT05,2026-10-03,198,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",Yes
+CALL076,AGENT09,2026-04-26,483,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL077,AGENT10,2026-03-06,591,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL078,AGENT04,2026-01-28,314,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL079,AGENT10,2026-06-07,82,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL080,AGENT01,2026-08-23,314,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL081,AGENT08,2026-07-16,192,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL082,AGENT01,2026-04-08,311,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL083,AGENT07,2026-06-01,466,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",Yes
+CALL084,AGENT06,2026-03-19,323,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL085,AGENT02,2026-09-08,224,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL086,AGENT08,2026-08-12,154,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL087,AGENT07,2026-01-04,173,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",Yes
+CALL088,AGENT01,2026-07-17,339,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",No
+CALL089,AGENT05,2026-09-25,361,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",Yes
+CALL090,AGENT10,2026-07-15,473,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL091,AGENT09,2026-09-26,449,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",Yes
+CALL092,AGENT03,2026-01-14,547,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL093,AGENT05,2026-02-18,512,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL094,AGENT01,2026-05-20,249,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
+CALL095,AGENT01,2026-02-01,413,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",No
+CALL096,AGENT02,2026-01-13,205,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL097,AGENT10,2026-03-05,128,"Customer: I want to know my bill amount.
+Agent: Hello! Thank you for calling us.
+Agent: May I verify your registered phone number?
+Customer: Yes, it is 9876543210.
+Agent: Your current bill is 850 rupees.
+Customer: Okay, thank you.
+Agent: Is there anything else I can help you with?
+Agent: Thank you for calling. Goodbye!",No
+CALL098,AGENT06,2026-08-27,216,"Customer: I cannot log into my account.
+Agent: Good afternoon! I can help you.
+Agent: Please confirm your registered email.
+Customer: user@example.com.
+Agent: I understand the issue.
+Agent: I have sent a password reset link.
+Customer: I received it. Thank you.
+Agent: Glad to help. Have a great day!",No
+CALL099,AGENT04,2026-08-04,296,"Customer: Hello, my internet is not working.
+Agent: Good morning! I am happy to help you.
+Agent: Could you please verify your account number?
+Customer: Yes, it is 123456.
+Agent: I understand your concern. Let me check.
+Agent: I have restarted your connection.
+Customer: Thank you, it is working now.
+Agent: You are welcome. Have a nice day!",Yes
+CALL100,AGENT06,2026-03-29,133,"Customer: My order has not arrived.
+Agent: Hello! How can I assist you today?
+Agent: Could you share your order ID?
+Customer: It is ORD456.
+Agent: I understand the delay is frustrating.
+Agent: Your order will arrive tomorrow.
+Customer: Okay, thanks.
+Agent: Thank you for your patience. Goodbye!",Yes
